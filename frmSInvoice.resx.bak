@@ -1,0 +1,1073 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="barButtonItemRefresh.ImageOptions.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABGdBTUEAALGPC/xhBQAAACp0RVh0VGl0
+        bGUAUmVmcmVzaEFsbFBpdm90VGFibGU7UmVmcmVzaDtVcGRhdGU7gLmk/QAAApJJREFUOE9lk21Ik1EU
+        x9ec0yW9qLlk6VypLUuTILZeiNJJuHTNNDZfculagr3Ym2kvYG1GRlZu9LIyStDQsmJYklh9yyD7oEJB
+        ZFEGUX2NvtXgdP7X5xlhF37Pueece89z7v0/j2LGmCWhZKIYlWThyzmZ/waCUbUtqx0er6lrd6v5fd0Z
+        829Y+IhzPppReXwmr7Q+UkhZ5DamlB/J8Vc154YHR4L0dmqYvv0cExY+4s7DOQFpDfEedCYK4BFdsjfL
+        f3vgBL37HqKep810tMNK5Y0rhYUv4k9OMS1UdmA5CqgZHE2hLKxNr9havzQ8+ukSnb5pI6s7o39Dqb5K
+        mxqXAQv/SqiaRqcu0KupduK1KBDLoAuFanPNku5gqJLO37NRgWtxf0KyJpXjCRJJ+ZWGwMnOPHowXiOw
+        etJRQMOIAtEWV9pkwU4DAbNN5+TYXGmBJq9Sf1bO/QvnIh3gLPHMQgm8dTaDOG4dc+STmRRGxyxgYhhx
+        B2qWi2bC0vk4h+8AheKch3LLIjmfaVKKiwIxkOXHr3FBz5CXHAez2zmON6MDdeaqxHiWsHfw5VUaeBEg
+        nvcgzggZYyHL6JeA4NbQfrLvWdZndWduy16nTSyuM9pK9mXd8ffW0+vPQUgYLqzNdPE+FBcFNJCltbtI
+        8GiigW489lDTxS20vSGbjnfY6e6zYzTyoY18XcXEkl/jPfMYHG+6A8hiqTJcZ7k6eR7uuF9Kw2ON9Obr
+        OXo+0USXHzogXdiywxBcsT7JyHtwPPn/UKg3Vejb2CYxyWvsul0bK/R9+dVpH1muP7Dw19oXuTkPheKY
+        SPsY0BKaIzGHmc9AJi0DWWHho235YsXtywOVcB4gbp2RC8rARzzyA00PheIvOpAOIaUhiVUAAAAASUVO
+        RK5CYII=
+</value>
+  </data>
+  <data name="barButtonItemRefresh.ImageOptions.LargeImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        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
+</value>
+  </data>
+  <assembly alias="DevExpress.Data.v21.2" name="DevExpress.Data.v21.2, Version=21.2.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+  <data name="barButtonCreateMergeInvoice.ImageOptions.SvgImage" type="DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v21.2" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        AAEAAAD/////AQAAAAAAAAAMAgAAAFlEZXZFeHByZXNzLkRhdGEudjIxLjIsIFZlcnNpb249MjEuMi42
+        LjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49Yjg4ZDE3NTRkNzAwZTQ5YQUBAAAAHURl
+        dkV4cHJlc3MuVXRpbHMuU3ZnLlN2Z0ltYWdlAQAAAAREYXRhBwICAAAACQMAAAAPAwAAAA0EAAAC77u/
+        PD94bWwgdmVyc2lvbj0nMS4wJyBlbmNvZGluZz0nVVRGLTgnPz4NCjxzdmcgeD0iMHB4IiB5PSIwcHgi
+        IHZpZXdCb3g9IjAgMCAzMiAzMiIgdmVyc2lvbj0iMS4xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcv
+        MjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiBlbmFibGUt
+        YmFja2dyb3VuZD0ibmV3IDAgMCAzMiAzMiIgeG1sOnNwYWNlPSJwcmVzZXJ2ZSIgaWQ9IkxheWVyXzEi
+        Pg0KICA8c3R5bGUgdHlwZT0idGV4dC9jc3MiPgoJLkJsYWNre2ZpbGw6IzcyNzI3Mjt9CgkuWWVsbG93
+        e2ZpbGw6I0ZGQjExNTt9CgkuQmx1ZXtmaWxsOiMxMTc3RDc7fQoJLkdyZWVue2ZpbGw6IzAzOUMyMzt9
+        CgkuUmVke2ZpbGw6I0QxMUMxQzt9CgkuV2hpdGV7ZmlsbDojRkZGRkZGO30KCS5zdDB7b3BhY2l0eTow
+        Ljc1O30KCS5zdDF7b3BhY2l0eTowLjU7fQoJLnN0MntvcGFjaXR5OjAuMjU7fQo8L3N0eWxlPg0KICA8
+        ZyBpZD0iQWRkSGVhZGVyIj4NCiAgICA8cmVjdCB4PSI0IiB5PSI2IiB3aWR0aD0iMTQiIGhlaWdodD0i
+        NiIgZmlsbD0iI0ZGQjExNSIgY2xhc3M9IlllbGxvdyIgLz4NCiAgICA8ZyBvcGFjaXR5PSIwLjc1IiBj
+        bGFzcz0ic3QwIj4NCiAgICAgIDxwYXRoIGQ9Ik0xOCwxNkg0di0yaDE0VjE2eiBNMTgsMThINHYyaDE0
+        VjE4eiBNMTgsMjJINHYyaDE0VjIyeiIgZmlsbD0iIzcyNzI3MiIgb3BhY2l0eT0iMC43NSIgY2xhc3M9
+        IkJsYWNrIiAvPg0KICAgIDwvZz4NCiAgICA8cGF0aCBkPSJNMjAsMTJ2MTRIMlY0aDE2aDJoMlYzYzAt
+        MC41LTAuNS0xLTEtMUgxQzAuNSwyLDAsMi41LDAsM3YyNGMwLDAuNSwwLjUsMSwxLDFoMjBjMC41LDAs
+        MS0wLjUsMS0xVjE2di00SDIweiAgICIgZmlsbD0iIzcyNzI3MiIgY2xhc3M9IkJsYWNrIiAvPg0KICAg
+        IDxwb2x5Z29uIHBvaW50cz0iMzIsNiAyOCw2IDI4LDIgMjQsMiAyNCw2IDIwLDYgMjAsMTAgMjQsMTAg
+        MjQsMTQgMjgsMTQgMjgsMTAgMzIsMTAgICIgZmlsbD0iIzAzOUMyMyIgY2xhc3M9IkdyZWVuIiAvPg0K
+        ICA8L2c+DQo8L3N2Zz4L
+</value>
+  </data>
+  <data name="barButtonItemCancelInvoice.ImageOptions.SvgImage" type="DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v21.2" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        AAEAAAD/////AQAAAAAAAAAMAgAAAFlEZXZFeHByZXNzLkRhdGEudjIxLjIsIFZlcnNpb249MjEuMi42
+        LjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49Yjg4ZDE3NTRkNzAwZTQ5YQUBAAAAHURl
+        dkV4cHJlc3MuVXRpbHMuU3ZnLlN2Z0ltYWdlAQAAAAREYXRhBwICAAAACQMAAAAPAwAAAB0EAAAC77u/
+        PD94bWwgdmVyc2lvbj0nMS4wJyBlbmNvZGluZz0nVVRGLTgnPz4NCjxzdmcgeD0iMHB4IiB5PSIwcHgi
+        IHZpZXdCb3g9IjAgMCAzMiAzMiIgdmVyc2lvbj0iMS4xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcv
+        MjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiBlbmFibGUt
+        YmFja2dyb3VuZD0ibmV3IDAgMCAzMiAzMiIgeG1sOnNwYWNlPSJwcmVzZXJ2ZSIgaWQ9IkxheWVyXzEi
+        Pg0KICA8c3R5bGUgdHlwZT0idGV4dC9jc3MiPgoJLkJsYWNre2ZpbGw6IzcyNzI3Mjt9CgkuWWVsbG93
+        e2ZpbGw6I0ZGQjExNTt9CgkuQmx1ZXtmaWxsOiMxMTc3RDc7fQoJLkdyZWVue2ZpbGw6IzAzOUMyMzt9
+        CgkuUmVke2ZpbGw6I0QxMUMxQzt9CgkuV2hpdGV7ZmlsbDojRkZGRkZGO30KCS5zdDB7b3BhY2l0eTow
+        Ljc1O30KCS5zdDF7b3BhY2l0eTowLjU7fQoJLnN0MntvcGFjaXR5OjAuMjU7fQo8L3N0eWxlPg0KICA8
+        ZyBpZD0iQWRkSGVhZGVyXzFfIj4NCiAgICA8cmVjdCB4PSI0IiB5PSI2IiB3aWR0aD0iMTQiIGhlaWdo
+        dD0iNiIgZmlsbD0iI0ZGQjExNSIgY2xhc3M9IlllbGxvdyIgLz4NCiAgICA8ZyBvcGFjaXR5PSIwLjc1
+        IiBjbGFzcz0ic3QwIj4NCiAgICAgIDxwYXRoIGQ9Ik0xOCwxNkg0di0yaDE0VjE2eiBNMTgsMThINHYy
+        aDE0VjE4eiBNMTgsMjJINHYyaDE0VjIyeiIgZmlsbD0iIzcyNzI3MiIgb3BhY2l0eT0iMC43NSIgY2xh
+        c3M9IkJsYWNrIiAvPg0KICAgIDwvZz4NCiAgICA8cGF0aCBkPSJNMjAsMjZIMlY0aDE2aDJoMC4ybDEu
+        Ni0xLjZDMjEuNiwyLjIsMjEuMywyLDIxLDJIMUMwLjUsMiwwLDIuNSwwLDN2MjRjMCwwLjUsMC41LDEs
+        MSwxaDIwYzAuNSwwLDEtMC41LDEtMSAgIHYtOS4ybC0yLTJWMjZ6IiBmaWxsPSIjNzI3MjcyIiBjbGFz
+        cz0iQmxhY2siIC8+DQogICAgPHBvbHlnb24gcG9pbnRzPSIyOCw1IDI1LDggMjIsNSAyMCw3IDIzLDEw
+        IDIwLDEzIDIyLDE1IDI1LDEyIDI4LDE1IDMwLDEzIDI3LDEwIDMwLDcgICIgZmlsbD0iI0QxMUMxQyIg
+        Y2xhc3M9IlJlZCIgLz4NCiAgPC9nPg0KPC9zdmc+Cw==
+</value>
+  </data>
+  <data name="barButtonItemGetConvertedInvoice.ImageOptions.SvgImage" type="DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v21.2" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        AAEAAAD/////AQAAAAAAAAAMAgAAAFlEZXZFeHByZXNzLkRhdGEudjIxLjIsIFZlcnNpb249MjEuMi42
+        LjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49Yjg4ZDE3NTRkNzAwZTQ5YQUBAAAAHURl
+        dkV4cHJlc3MuVXRpbHMuU3ZnLlN2Z0ltYWdlAQAAAAREYXRhBwICAAAACQMAAAAPAwAAAFwEAAAC77u/
+        PD94bWwgdmVyc2lvbj0nMS4wJyBlbmNvZGluZz0nVVRGLTgnPz4NCjxzdmcgeD0iMHB4IiB5PSIwcHgi
+        IHZpZXdCb3g9IjAgMCAzMiAzMiIgdmVyc2lvbj0iMS4xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcv
+        MjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4bWw6c3Bh
+        Y2U9InByZXNlcnZlIiBpZD0iTGF5ZXJfMSIgc3R5bGU9ImVuYWJsZS1iYWNrZ3JvdW5kOm5ldyAwIDAg
+        MzIgMzIiPg0KICA8c3R5bGUgdHlwZT0idGV4dC9jc3MiPgoJLkJsdWV7ZmlsbDojMzU3NUJCO30KCS5C
+        bGFja3tmaWxsOiM3MzczNzQ7fQoJLldoaXRle2ZpbGw6I0ZGRkZGRjt9CgkuWWVsbG93e2ZpbGw6I0ZD
+        QjAxQjt9CgkuUmVke2ZpbGw6I0QwMjAyNzt9CgkuR3JlZW57ZmlsbDojMTI5QzQ5O30KCS5zdDB7b3Bh
+        Y2l0eTowLjU7fQo8L3N0eWxlPg0KICA8cGF0aCBkPSJNMjksOGgtOVYxYzAtMC41LTAuNS0xLTEtMUgz
+        QzIuNSwwLDIsMC41LDIsMXYyMGMwLDAuNSwwLjUsMSwxLDFoOXY3YzAsMC41LDAuNSwxLDEsMWgxNmMw
+        LjUsMCwxLTAuNSwxLTFWOSAgQzMwLDguNSwyOS41LDgsMjksOHogTTEyLDl2MTFINFYyaDE0djZoLTVD
+        MTIuNSw4LDEyLDguNSwxMiw5eiBNMjgsMjhIMTRWMTBoMTRWMjh6IiBjbGFzcz0iQmxhY2siIC8+DQog
+        IDxwYXRoIGQ9Ik0yNiwxNEgxNnYtMmgxMFYxNHogTTI2LDIwSDE2djJoMTBWMjB6IiBjbGFzcz0iUmVk
+        IiAvPg0KICA8ZyBjbGFzcz0ic3QwIj4NCiAgICA8cGF0aCBkPSJNMTYsMjRoMTB2MkgxNlYyNHogTTE2
+        LDE2djJoMTB2LTJIMTZ6IiBjbGFzcz0iQmxhY2siIC8+DQogIDwvZz4NCiAgPGcgY2xhc3M9InN0MCI+
+        DQogICAgPHBhdGggZD0iTTE2LDZINlY0aDEwVjZ6IE0xMCw4SDZ2Mmg0Vjh6IE0xMCwxMkg2djJoNFYx
+        MnogTTEwLDE2SDZ2Mmg0VjE2eiIgY2xhc3M9IkJsYWNrIiAvPg0KICA8L2c+DQogIDxwYXRoIGQ9Ik0y
+        NSwyYzEuNywwLDMsMS4zLDMsM3YxaC0yVjVjMC0wLjYtMC40LTEtMS0xaC0xdjJsLTMtM2wzLTN2Mkgy
+        NXogTTgsMjh2MmwzLTNsLTMtM3YySDdjLTAuNiwwLTEtMC40LTEtMXYtMSAgSDR2MWMwLDEuNywxLjMs
+        MywzLDNIOHoiIGNsYXNzPSJCbHVlIiAvPg0KPC9zdmc+Cw==
+</value>
+  </data>
+  <data name="barButtonItemGetInvoiceFile.ImageOptions.SvgImage" type="DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v21.2" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        AAEAAAD/////AQAAAAAAAAAMAgAAAFlEZXZFeHByZXNzLkRhdGEudjIxLjIsIFZlcnNpb249MjEuMi42
+        LjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49Yjg4ZDE3NTRkNzAwZTQ5YQUBAAAAHURl
+        dkV4cHJlc3MuVXRpbHMuU3ZnLlN2Z0ltYWdlAQAAAAREYXRhBwICAAAACQMAAAAPAwAAAPYCAAAC77u/
+        PD94bWwgdmVyc2lvbj0nMS4wJyBlbmNvZGluZz0nVVRGLTgnPz4NCjxzdmcgeD0iMHB4IiB5PSIwcHgi
+        IHZpZXdCb3g9IjAgMCAzMiAzMiIgdmVyc2lvbj0iMS4xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcv
+        MjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4bWw6c3Bh
+        Y2U9InByZXNlcnZlIiBpZD0iTGF5ZXJfMSIgc3R5bGU9ImVuYWJsZS1iYWNrZ3JvdW5kOm5ldyAwIDAg
+        MzIgMzIiPg0KICA8c3R5bGUgdHlwZT0idGV4dC9jc3MiPgoJLkJsdWV7ZmlsbDojMzU3NUJCO30KCS5C
+        bGFja3tmaWxsOiM3MzczNzQ7fQoJLldoaXRle2ZpbGw6I0ZGRkZGRjt9CgkuWWVsbG93e2ZpbGw6I0ZD
+        QjAxQjt9CgkuUmVke2ZpbGw6I0QwMjAyNzt9CgkuR3JlZW57ZmlsbDojMTI5QzQ5O30KCS5zdDB7b3Bh
+        Y2l0eTowLjU7fQo8L3N0eWxlPg0KICA8cGF0aCBkPSJNMjUsMkg1QzQuNSwyLDQsMi41LDQsM3YyNGMw
+        LDAuNSwwLjUsMSwxLDFoMjBjMC41LDAsMS0wLjUsMS0xVjNDMjYsMi41LDI1LjUsMiwyNSwyeiBNMjQs
+        MjZINlY0aDE4VjI2eiIgY2xhc3M9IkJsYWNrIiAvPg0KICA8cGF0aCBkPSJNMjIsMTJIOHYtMmgxNFYx
+        MnogTTIyLDE4SDh2MmgxNFYxOHoiIGNsYXNzPSJSZWQiIC8+DQogIDxnIGNsYXNzPSJzdDAiPg0KICAg
+        IDxwYXRoIGQ9Ik0yMiw4SDhWNmgxNFY4eiBNMjIsMTRIOHYyaDE0VjE0eiBNMjIsMjJIOHYyaDE0VjIy
+        eiIgY2xhc3M9IkJsYWNrIiAvPg0KICA8L2c+DQo8L3N2Zz4L
+</value>
+  </data>
+  <data name="barButtonItemCompanyInfo.ImageOptions.SvgImage" type="DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v21.2" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        AAEAAAD/////AQAAAAAAAAAMAgAAAFlEZXZFeHByZXNzLkRhdGEudjIxLjIsIFZlcnNpb249MjEuMi42
+        LjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49Yjg4ZDE3NTRkNzAwZTQ5YQUBAAAAHURl
+        dkV4cHJlc3MuVXRpbHMuU3ZnLlN2Z0ltYWdlAQAAAAREYXRhBwICAAAACQMAAAAPAwAAACQDAAAC77u/
+        PD94bWwgdmVyc2lvbj0nMS4wJyBlbmNvZGluZz0nVVRGLTgnPz4NCjxzdmcgeD0iMHB4IiB5PSIwcHgi
+        IHZpZXdCb3g9IjAgMCAzMiAzMiIgdmVyc2lvbj0iMS4xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcv
+        MjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiBlbmFibGUt
+        YmFja2dyb3VuZD0ibmV3IDAgMCAzMiAzMiIgeG1sOnNwYWNlPSJwcmVzZXJ2ZSIgaWQ9IkxheWVyXzEi
+        Pg0KICA8c3R5bGUgdHlwZT0idGV4dC9jc3MiPgoJLlllbGxvd3tmaWxsOiNGRkIxMTU7fQoJLlJlZHtm
+        aWxsOiNEMTFDMUM7fQoJLkJsdWV7ZmlsbDojMTE3N0Q3O30KCS5HcmVlbntmaWxsOiMwMzlDMjM7fQoJ
+        LkJsYWNre2ZpbGw6IzcyNzI3Mjt9CgkuV2hpdGV7ZmlsbDojRkZGRkZGO30KCS5zdDB7b3BhY2l0eTow
+        LjU7fQoJLnN0MXtkaXNwbGF5Om5vbmU7fQoJLnN0MntkaXNwbGF5OmlubGluZTtmaWxsOiMwMzlDMjM7
+        fQoJLnN0M3tkaXNwbGF5OmlubGluZTtmaWxsOiNEMTFDMUM7fQoJLnN0NHtkaXNwbGF5OmlubGluZTtm
+        aWxsOiM3MjcyNzI7fQo8L3N0eWxlPg0KICA8ZyBpZD0iQWJvdXQiPg0KICAgIDxwYXRoIGQ9Ik0xNiwy
+        QzguMywyLDIsOC4zLDIsMTZzNi4zLDE0LDE0LDE0czE0LTYuMywxNC0xNFMyMy43LDIsMTYsMnogTTE2
+        LDZjMS4xLDAsMiwwLjksMiwycy0wLjksMi0yLDJzLTItMC45LTItMiAgIFMxNC45LDYsMTYsNnogTTIw
+        LDI0aC04di0yaDJ2LThoLTJ2LTJoMmg0djEwaDJWMjR6IiBmaWxsPSIjMTE3N0Q3IiBjbGFzcz0iQmx1
+        ZSIgLz4NCiAgPC9nPg0KPC9zdmc+Cw==
+</value>
+  </data>
+  <data name="barButtonItem1.ImageOptions.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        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
+        TP8HAaPi3iu+/KoAAAAASUVORK5CYII=
+</value>
+  </data>
+  <data name="barButtonItemView.ImageOptions.SvgImage" type="DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v21.2" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        AAEAAAD/////AQAAAAAAAAAMAgAAAFlEZXZFeHByZXNzLkRhdGEudjIxLjIsIFZlcnNpb249MjEuMi42
+        LjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49Yjg4ZDE3NTRkNzAwZTQ5YQUBAAAAHURl
+        dkV4cHJlc3MuVXRpbHMuU3ZnLlN2Z0ltYWdlAQAAAAREYXRhBwICAAAACQMAAAAPAwAAAKQDAAAC77u/
+        PD94bWwgdmVyc2lvbj0nMS4wJyBlbmNvZGluZz0nVVRGLTgnPz4NCjxzdmcgeD0iMHB4IiB5PSIwcHgi
+        IHZpZXdCb3g9IjAgMCAzMiAzMiIgdmVyc2lvbj0iMS4xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcv
+        MjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiBlbmFibGUt
+        YmFja2dyb3VuZD0ibmV3IDAgMCAzMiAzMiIgeG1sOnNwYWNlPSJwcmVzZXJ2ZSIgaWQ9IlZpZXdNZXJn
+        ZWREYXRhIj4NCiAgPHN0eWxlIHR5cGU9InRleHQvY3NzIj4KCS5CbGFja3tmaWxsOiM3MjcyNzI7fQoJ
+        LkJsdWV7ZmlsbDojMTE3N0Q3O30KCS5ZZWxsb3d7ZmlsbDojRkZCMTE1O30KPC9zdHlsZT4NCiAgPHBh
+        dGggZD0iTTYsNmgxOHYySDZWNnogTTIxLjQsMjhINFYyaDIydjIxLjRsMiwyVjFjMC0wLjUtMC41LTEt
+        MS0xSDNDMi41LDAsMiwwLjUsMiwxdjI4YzAsMC41LDAuNSwxLDEsMWgyMC40ICBMMjEuNCwyOHogTTEy
+        LDE0SDZ2Mmg2VjE0eiBNMTAsMThINnYyaDRWMTh6IE0xMCwyMkg2djJoNFYyMnoiIGZpbGw9IiM3Mjcy
+        NzIiIGNsYXNzPSJCbGFjayIgLz4NCiAgPHJlY3QgeD0iNiIgeT0iMTAiIHdpZHRoPSIxOCIgaGVpZ2h0
+        PSIyIiBmaWxsPSIjRkZCMTE1IiBjbGFzcz0iWWVsbG93IiAvPg0KICA8cGF0aCBkPSJNMjcuNiwyNy45
+        TDIzLDIzLjNjMC42LTAuOSwxLTIuMSwxLTMuM2MwLTMuMy0yLjctNi02LTZjLTMuMywwLTYsMi43LTYs
+        NnMyLjcsNiw2LDZjMS4yLDAsMi4zLTAuNCwzLjMtMSAgbDQuNiw0LjZjMC41LDAuNSwxLjMsMC41LDEu
+        NywwQzI4LjEsMjkuMiwyOC4xLDI4LjQsMjcuNiwyNy45eiBNMTgsMjRjLTIuMiwwLTQtMS44LTQtNGMw
+        LTIuMiwxLjgtNCw0LTRzNCwxLjgsNCw0ICBDMjIsMjIuMiwyMC4yLDI0LDE4LDI0eiIgZmlsbD0iIzEx
+        NzdENyIgY2xhc3M9IkJsdWUiIC8+DQo8L3N2Zz4L
+</value>
+  </data>
+  <data name="barButtonUpdater.ImageOptions.SvgImage" type="DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v21.2" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        AAEAAAD/////AQAAAAAAAAAMAgAAAFlEZXZFeHByZXNzLkRhdGEudjIxLjIsIFZlcnNpb249MjEuMi42
+        LjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49Yjg4ZDE3NTRkNzAwZTQ5YQUBAAAAHURl
+        dkV4cHJlc3MuVXRpbHMuU3ZnLlN2Z0ltYWdlAQAAAAREYXRhBwICAAAACQMAAAAPAwAAAEYDAAAC77u/
+        PD94bWwgdmVyc2lvbj0nMS4wJyBlbmNvZGluZz0nVVRGLTgnPz4NCjxzdmcgeD0iMHB4IiB5PSIwcHgi
+        IHZpZXdCb3g9IjAgMCAzMiAzMiIgdmVyc2lvbj0iMS4xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcv
+        MjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiBlbmFibGUt
+        YmFja2dyb3VuZD0ibmV3IDAgMCAzMiAzMiIgeG1sOnNwYWNlPSJwcmVzZXJ2ZSIgaWQ9IkxheWVyXzEi
+        Pg0KICA8c3R5bGUgdHlwZT0idGV4dC9jc3MiPgoJLkJsdWV7ZmlsbDojMTE3N0Q3O30KCS5ZZWxsb3d7
+        ZmlsbDojRkZCMTE1O30KCS5CbGFja3tmaWxsOiM3MjcyNzI7fQoJLkdyZWVue2ZpbGw6IzAzOUMyMzt9
+        CgkuUmVke2ZpbGw6I0QxMUMxQzt9Cgkuc3Qwe29wYWNpdHk6MC43NTt9Cgkuc3Qxe29wYWNpdHk6MC41
+        O30KPC9zdHlsZT4NCiAgPGcgaWQ9IlJlZnJlc2hfMV8iPg0KICAgIDxwYXRoIGQ9Ik0yNC41LDcuNUMy
+        Mi4zLDUuMywxOS4zLDQsMTYsNEMxMC4xLDQsNS4xLDguMyw0LjIsMTRoNC4xYzAuOS0zLjQsNC02LDcu
+        Ny02YzIuMiwwLDQuMiwwLjksNS42LDIuNEwxOCwxNCAgIGg1LjdoNC4xSDI4VjRMMjQuNSw3LjV6IiBm
+        aWxsPSIjMDM5QzIzIiBjbGFzcz0iR3JlZW4iIC8+DQogICAgPHBhdGggZD0iTTE2LjIsMjRjLTIuMiww
+        LTQuMi0wLjktNS42LTIuNGwzLjYtMy42SDguNEg0LjRINC4ydjEwbDMuNS0zLjVjMi4yLDIuMiw1LjIs
+        My41LDguNSwzLjUgICBDMjIuMSwyOCwyNywyMy43LDI4LDE4aC00LjFDMjMsMjEuNCwxOS45LDI0LDE2
+        LjIsMjR6IiBmaWxsPSIjMDM5QzIzIiBjbGFzcz0iR3JlZW4iIC8+DQogIDwvZz4NCjwvc3ZnPgs=
+</value>
+  </data>
+  <data name="barButtonItemConfig.ImageOptions.SvgImage" type="DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v21.2" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        AAEAAAD/////AQAAAAAAAAAMAgAAAFlEZXZFeHByZXNzLkRhdGEudjIxLjIsIFZlcnNpb249MjEuMi42
+        LjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49Yjg4ZDE3NTRkNzAwZTQ5YQUBAAAAHURl
+        dkV4cHJlc3MuVXRpbHMuU3ZnLlN2Z0ltYWdlAQAAAAREYXRhBwICAAAACQMAAAAPAwAAAPwFAAAC77u/
+        PD94bWwgdmVyc2lvbj0nMS4wJyBlbmNvZGluZz0nVVRGLTgnPz4NCjxzdmcgeD0iMHB4IiB5PSIwcHgi
+        IHZpZXdCb3g9IjAgMCAzMiAzMiIgdmVyc2lvbj0iMS4xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcv
+        MjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiBlbmFibGUt
+        YmFja2dyb3VuZD0ibmV3IDAgMCAzMiAzMiIgeG1sOnNwYWNlPSJwcmVzZXJ2ZSIgaWQ9IkxheWVyXzEi
+        Pg0KICA8c3R5bGUgdHlwZT0idGV4dC9jc3MiPgoJLlJlZHtmaWxsOiNEMTFDMUM7fQoJLkJsYWNre2Zp
+        bGw6IzcyNzI3Mjt9CgkuQmx1ZXtmaWxsOiMxMTc3RDc7fQoJLkdyZWVue2ZpbGw6IzAzOUMyMzt9Cgku
+        WWVsbG93e2ZpbGw6I0ZGQjExNTt9CgkuV2hpdGV7ZmlsbDojRkZGRkZGO30KCS5zdDB7b3BhY2l0eTow
+        LjU7fQoJLnN0MXtvcGFjaXR5OjAuNzU7fQoJLnN0MntvcGFjaXR5OjAuMjU7fQo8L3N0eWxlPg0KICA8
+        ZyBpZD0iVmlld1NldHRpbmdzXzFfIj4NCiAgICA8cGF0aCBkPSJNMzIsOVY3bC0yLjUtMC42QzI5LjQs
+        NiwyOS4yLDUuNiwyOSw1LjJsMS41LTIuMWwtMS42LTEuNkwyNi44LDNjLTAuNC0wLjItMC44LTAuNC0x
+        LjItMC41TDI1LDBoLTIgICBsLTAuNiwyLjVDMjIsMi42LDIxLjYsMi44LDIxLjIsM2wtMi0xLjVsLTEu
+        NywxLjdsMS41LDJjLTAuMiwwLjQtMC40LDAuOC0wLjUsMS4yTDE2LDd2MmwyLjUsMC42YzAuMSwwLjQs
+        MC4zLDAuOCwwLjUsMS4yICAgbC0xLjUsMi4xbDEuNiwxLjZsMi4xLTEuNWMwLjQsMC4yLDAuOCwwLjQs
+        MS4yLDAuNUwyMywxNmgybDAuNi0yLjVjMC40LTAuMSwwLjgtMC4zLDEuMi0wLjVsMi4xLDEuNWwxLjYt
+        MS42TDI5LDEwLjggICBjMC4yLTAuNCwwLjQtMC44LDAuNS0xLjJMMzIsOXogTTI0LDEwYy0xLjEsMC0y
+        LTAuOS0yLTJjMC0xLjEsMC45LTIsMi0yczIsMC45LDIsMkMyNiw5LjEsMjUuMSwxMCwyNCwxMHogTTE4
+        LDIxICAgYzAtMC4zLDAtMC42LTAuMS0wLjhsMi4xLTEuOGwtMC44LTEuOWwtMi43LDAuMmMtMC4zLTAu
+        NC0wLjctMC44LTEuMi0xLjJsMC4yLTIuN0wxMy42LDEybC0xLjgsMi4xQzExLjYsMTQsMTEuMywxNCwx
+        MSwxNCAgIHMtMC42LDAtMC44LDAuMUw4LjQsMTJsLTEuOSwwLjhsMC4yLDIuN2MtMC40LDAuMy0wLjgs
+        MC43LTEuMiwxLjJsLTIuNy0wLjJMMiwxOC40bDIuMSwxLjhDNCwyMC40LDQsMjAuNyw0LDIxczAsMC42
+        LDAuMSwwLjggICBMMiwyMy42bDAuOCwxLjlsMi43LTAuMmMwLjMsMC40LDAuNywwLjgsMS4yLDEuMmwt
+        MC4yLDIuN0w4LjQsMzBsMS44LTIuMWMwLjMsMCwwLjUsMC4xLDAuOCwwLjFzMC42LDAsMC44LTAuMWwx
+        LjgsMi4xbDEuOS0wLjggICBsLTAuMi0yLjdjMC40LTAuMywwLjgtMC43LDEuMi0xLjJsMi43LDAuMmww
+        LjgtMS45bC0yLjEtMS44QzE4LDIxLjYsMTgsMjEuMywxOCwyMXogTTExLDI0Yy0xLjcsMC0zLTEuMy0z
+        LTNzMS4zLTMsMy0zczMsMS4zLDMsMyAgIFMxMi43LDI0LDExLDI0eiIgZmlsbD0iIzcyNzI3MiIgY2xh
+        c3M9IkJsYWNrIiAvPg0KICA8L2c+DQo8L3N2Zz4L
+</value>
+  </data>
+  <data name="barButtonExportExcel.ImageOptions.SvgImage" type="DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v21.2" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        AAEAAAD/////AQAAAAAAAAAMAgAAAFlEZXZFeHByZXNzLkRhdGEudjIxLjIsIFZlcnNpb249MjEuMi42
+        LjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49Yjg4ZDE3NTRkNzAwZTQ5YQUBAAAAHURl
+        dkV4cHJlc3MuVXRpbHMuU3ZnLlN2Z0ltYWdlAQAAAAREYXRhBwICAAAACQMAAAAPAwAAAM8CAAAC77u/
+        PD94bWwgdmVyc2lvbj0nMS4wJyBlbmNvZGluZz0nVVRGLTgnPz4NCjxzdmcgeD0iMHB4IiB5PSIwcHgi
+        IHZpZXdCb3g9IjAgMCAzMiAzMiIgdmVyc2lvbj0iMS4xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcv
+        MjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiBlbmFibGUt
+        YmFja2dyb3VuZD0ibmV3IDAgMCAzMiAzMiIgeG1sOnNwYWNlPSJwcmVzZXJ2ZSIgaWQ9IlVubWVyZ2Vf
+        Q2VsbHMiPg0KICA8c3R5bGUgdHlwZT0idGV4dC9jc3MiPgoJLkJsYWNre2ZpbGw6IzcyNzI3Mjt9Cgku
+        R3JlZW57ZmlsbDojMDM5QzIzO30KCS5zdDB7b3BhY2l0eTowLjU7fQo8L3N0eWxlPg0KICA8ZyBvcGFj
+        aXR5PSIwLjUiIGNsYXNzPSJzdDAiPg0KICAgIDxwYXRoIGQ9Ik0yMiwwaDh2NmgtOFYweiBNMTIsMHY2
+        aDhWMEgxMnogTTEwLDZWMEgydjZIMTB6IE0xMCwxNFY4SDJ2NkgxMHogTTEwLDIydi02SDJ2NkgxMHog
+        TTMwLDMwdi02aC04djZIMzB6ICAgIE0yMCwzMHYtNmgtOHY2SDIweiBNMTAsMzB2LTZIMnY2SDEweiIg
+        ZmlsbD0iIzcyNzI3MiIgb3BhY2l0eT0iMC41IiBjbGFzcz0iQmxhY2siIC8+DQogIDwvZz4NCiAgPHBh
+        dGggZD0iTTIwLDE0aC04VjhoOFYxNHogTTMwLDhoLTh2Nmg4Vjh6IE0zMCwxNmgtOHY2aDhWMTZ6IE0y
+        MCwxNmgtOHY2aDhWMTZ6IiBmaWxsPSIjMDM5QzIzIiBjbGFzcz0iR3JlZW4iIC8+DQo8L3N2Zz4L
+</value>
+  </data>
+  <data name="barButtonDeleteLst.ImageOptions.SvgImage" type="DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v21.2" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        AAEAAAD/////AQAAAAAAAAAMAgAAAFlEZXZFeHByZXNzLkRhdGEudjIxLjIsIFZlcnNpb249MjEuMi42
+        LjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49Yjg4ZDE3NTRkNzAwZTQ5YQUBAAAAHURl
+        dkV4cHJlc3MuVXRpbHMuU3ZnLlN2Z0ltYWdlAQAAAAREYXRhBwICAAAACQMAAAAPAwAAAFcDAAAC77u/
+        PD94bWwgdmVyc2lvbj0nMS4wJyBlbmNvZGluZz0nVVRGLTgnPz4NCjxzdmcgeD0iMHB4IiB5PSIwcHgi
+        IHZpZXdCb3g9IjAgMCAzMiAzMiIgdmVyc2lvbj0iMS4xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcv
+        MjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiBlbmFibGUt
+        YmFja2dyb3VuZD0ibmV3IDAgMCAzMiAzMiIgeG1sOnNwYWNlPSJwcmVzZXJ2ZSIgaWQ9IlVuZ3JvdXAi
+        Pg0KICA8c3R5bGUgdHlwZT0idGV4dC9jc3MiPgoJLkJsYWNre2ZpbGw6IzcyNzI3Mjt9CgkuUmVke2Zp
+        bGw6I0QxMUMxQzt9Cgkuc3Qwe29wYWNpdHk6MC41O30KPC9zdHlsZT4NCiAgPGcgb3BhY2l0eT0iMC41
+        IiBjbGFzcz0ic3QwIj4NCiAgICA8cGF0aCBkPSJNMTYsMGgxNnY2SDE2VjB6IE0xNiwxNGgxNlY4SDE2
+        VjE0eiBNMTYsMjJoMTZ2LTZIMTZWMjJ6IE0xNiwzMGgxNnYtNkgxNlYzMHoiIGZpbGw9IiM3MjcyNzIi
+        IG9wYWNpdHk9IjAuNSIgY2xhc3M9IkJsYWNrIiAvPg0KICA8L2c+DQogIDxwYXRoIGQ9Ik0xNCwwdjJI
+        OHY0SDZWMEgxNHogTTgsMjRINnY2aDh2LTJIOFYyNHoiIGZpbGw9IiM3MjcyNzIiIGNsYXNzPSJCbGFj
+        ayIgLz4NCiAgPHBhdGggZD0iTTEzLDhIMUMwLjQsOCwwLDguNCwwLDl2MTJjMCwwLjYsMC40LDEsMSwx
+        aDEyYzAuNiwwLDEtMC40LDEtMVY5QzE0LDguNCwxMy42LDgsMTMsOHogTTExLjIsMTcuOGwtMS40LDEu
+        NCAgTDcsMTYuNGwtMi44LDIuOGwtMS40LTEuNEw1LjYsMTVsLTIuOC0yLjhsMS40LTEuNEw3LDEzLjZs
+        Mi44LTIuOGwxLjQsMS40TDguNCwxNUwxMS4yLDE3Ljh6IiBmaWxsPSIjRDExQzFDIiBjbGFzcz0iUmVk
+        IiAvPg0KPC9zdmc+Cw==
+</value>
+  </data>
+  <data name="barButtonVoidTemplate.ImageOptions.SvgImage" type="DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v21.2" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        AAEAAAD/////AQAAAAAAAAAMAgAAAFlEZXZFeHByZXNzLkRhdGEudjIxLjIsIFZlcnNpb249MjEuMi42
+        LjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49Yjg4ZDE3NTRkNzAwZTQ5YQUBAAAAHURl
+        dkV4cHJlc3MuVXRpbHMuU3ZnLlN2Z0ltYWdlAQAAAAREYXRhBwICAAAACQMAAAAPAwAAAF4CAAAC77u/
+        PD94bWwgdmVyc2lvbj0nMS4wJyBlbmNvZGluZz0nVVRGLTgnPz4NCjxzdmcgeD0iMHB4IiB5PSIwcHgi
+        IHZpZXdCb3g9IjAgMCAzMiAzMiIgdmVyc2lvbj0iMS4xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcv
+        MjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4bWw6c3Bh
+        Y2U9InByZXNlcnZlIiBpZD0iTWVyZ2VfQWNyb3NzIiBzdHlsZT0iZW5hYmxlLWJhY2tncm91bmQ6bmV3
+        IDAgMCAzMiAzMiI+DQogIDxzdHlsZSB0eXBlPSJ0ZXh0L2NzcyI+CgkuQmxhY2t7ZmlsbDojNzI3Mjcy
+        O30KCS5HcmVlbntmaWxsOiMwMzlDMjM7fQoJLnN0MHtvcGFjaXR5OjAuNTt9Cjwvc3R5bGU+DQogIDxn
+        IGNsYXNzPSJzdDAiPg0KICAgIDxwYXRoIGQ9Ik0yMiwwaDh2NmgtOFYweiBNMTIsMHY2aDhWMEgxMnog
+        TTEwLDZWMEgydjZIMTB6IE0zMCwzMHYtNmgtOHY2SDMweiBNMjAsMzB2LTZoLTh2NkgyMHogTTEwLDMw
+        di02SDJ2NkgxMHoiIGNsYXNzPSJCbGFjayIgLz4NCiAgPC9nPg0KICA8cGF0aCBkPSJNMiw4djE0aDI4
+        VjhIMnogTTIyLDE4di0ySDZ2LTJoMTZ2LTJsNCwzTDIyLDE4eiIgY2xhc3M9IkdyZWVuIiAvPg0KPC9z
+        dmc+Cw==
+</value>
+  </data>
+  <data name="barButtonGetInvoiceList.ImageOptions.SvgImage" type="DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v21.2" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        AAEAAAD/////AQAAAAAAAAAMAgAAAFlEZXZFeHByZXNzLkRhdGEudjIxLjIsIFZlcnNpb249MjEuMi42
+        LjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49Yjg4ZDE3NTRkNzAwZTQ5YQUBAAAAHURl
+        dkV4cHJlc3MuVXRpbHMuU3ZnLlN2Z0ltYWdlAQAAAAREYXRhBwICAAAACQMAAAAPAwAAAKcDAAAC77u/
+        PD94bWwgdmVyc2lvbj0nMS4wJyBlbmNvZGluZz0nVVRGLTgnPz4NCjxzdmcgeD0iMHB4IiB5PSIwcHgi
+        IHZpZXdCb3g9IjAgMCAzMiAzMiIgdmVyc2lvbj0iMS4xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcv
+        MjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4bWw6c3Bh
+        Y2U9InByZXNlcnZlIiBpZD0iTGF5ZXJfMSIgc3R5bGU9ImVuYWJsZS1iYWNrZ3JvdW5kOm5ldyAwIDAg
+        MzIgMzIiPg0KICA8c3R5bGUgdHlwZT0idGV4dC9jc3MiPgoJLkJsYWNre2ZpbGw6IzcyNzI3Mjt9Cgku
+        Qmx1ZXtmaWxsOiMxMTc3RDc7fQoJLkdyZWVue2ZpbGw6IzAzOUMyMzt9CgkuWWVsbG93e2ZpbGw6I0ZG
+        QjExNTt9CgkuUmVke2ZpbGw6I0QxMUMxQzt9CgkuV2hpdGV7ZmlsbDojRkZGRkZGO30KCS5zdDB7b3Bh
+        Y2l0eTowLjU7fQoJLnN0MXtvcGFjaXR5OjAuNzU7fQo8L3N0eWxlPg0KICA8ZyBpZD0iUHJpbnRDdXJy
+        ZW50UGFnZSI+DQogICAgPHBhdGggZD0iTTI5LDBIMTNjLTAuNSwwLTEsMC41LTEsMXYzSDlDOC41LDQs
+        OCw0LjUsOCw1djNINUM0LjUsOCw0LDguNSw0LDl2M2gydi0yaDE0djE2aC0ydjJoM2MwLjUsMCwxLTAu
+        NSwxLTF2LTMgICBoM2MwLjUsMCwxLTAuNSwxLTF2LTNoM2MwLjUsMCwxLTAuNSwxLTFWMUMzMCwwLjUs
+        MjkuNSwwLDI5LDB6IE0yNCwyMmgtMlY5YzAtMC41LTAuNS0xLTEtMUgxMFY2aDE0VjIyeiBNMjgsMTho
+        LTJWNSAgIGMwLTAuNS0wLjUtMS0xLTFIMTRWMmgxNFYxOHoiIGNsYXNzPSJCbGFjayIgLz4NCiAgICA8
+        cGF0aCBkPSJNMTcsMTJIMWMtMC41LDAtMSwwLjUtMSwxdjE4YzAsMC41LDAuNSwxLDEsMWgxNmMwLjUs
+        MCwxLTAuNSwxLTFWMTNDMTgsMTIuNSwxNy41LDEyLDE3LDEyeiBNMTYsMzBIMlYxNGgxNCAgIFYzMHoi
+        IGNsYXNzPSJCbHVlIiAvPg0KICA8L2c+DQo8L3N2Zz4L
+</value>
+  </data>
+  <data name="barButtonCreateSplitInvoice.ImageOptions.SvgImage" type="DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v21.2" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        AAEAAAD/////AQAAAAAAAAAMAgAAAFlEZXZFeHByZXNzLkRhdGEudjIxLjIsIFZlcnNpb249MjEuMi42
+        LjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49Yjg4ZDE3NTRkNzAwZTQ5YQUBAAAAHURl
+        dkV4cHJlc3MuVXRpbHMuU3ZnLlN2Z0ltYWdlAQAAAAREYXRhBwICAAAACQMAAAAPAwAAAL8DAAAC77u/
+        PD94bWwgdmVyc2lvbj0nMS4wJyBlbmNvZGluZz0nVVRGLTgnPz4NCjxzdmcgeD0iMHB4IiB5PSIwcHgi
+        IHZpZXdCb3g9IjAgMCAzMiAzMiIgdmVyc2lvbj0iMS4xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcv
+        MjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4bWw6c3Bh
+        Y2U9InByZXNlcnZlIiBpZD0iTGF5ZXJfMSIgc3R5bGU9ImVuYWJsZS1iYWNrZ3JvdW5kOm5ldyAwIDAg
+        MzIgMzIiPg0KICA8c3R5bGUgdHlwZT0idGV4dC9jc3MiPgoJLkJsYWNre2ZpbGw6IzcyNzI3Mjt9Cgku
+        WWVsbG93e2ZpbGw6I0ZGQjExNTt9CgkuQmx1ZXtmaWxsOiMxMTc3RDc7fQoJLkdyZWVue2ZpbGw6IzAz
+        OUMyMzt9CgkuUmVke2ZpbGw6I0QxMUMxQzt9CgkuV2hpdGV7ZmlsbDojRkZGRkZGO30KCS5zdDB7b3Bh
+        Y2l0eTowLjc1O30KCS5zdDF7b3BhY2l0eTowLjU7fQoJLnN0MntvcGFjaXR5OjAuMjU7fQo8L3N0eWxl
+        Pg0KICA8ZyBpZD0iQWRkR3JvdXBIZWFkZXJfMV8iPg0KICAgIDxyZWN0IHg9IjQiIHk9IjgiIHdpZHRo
+        PSIxNCIgaGVpZ2h0PSI2IiBjbGFzcz0iQmx1ZSIgLz4NCiAgICA8ZyBjbGFzcz0ic3QwIj4NCiAgICAg
+        IDxwYXRoIGQ9Ik0xOCwxOEg0di0yaDE0VjE4eiBNMTgsMjBINHYyaDE0VjIweiBNMTgsMjRINHYyaDE0
+        VjI0eiIgY2xhc3M9IkJsYWNrIiAvPg0KICAgIDwvZz4NCiAgICA8cGF0aCBkPSJNMjAsMTR2MTRIMlY2
+        aDE2aDJoMlY1YzAtMC41LTAuNS0xLTEtMUgxQzAuNSw0LDAsNC41LDAsNXYyNGMwLDAuNSwwLjUsMSwx
+        LDFoMjBjMC41LDAsMS0wLjUsMS0xVjE4di00SDIweiAgICIgY2xhc3M9IkJsYWNrIiAvPg0KICAgIDxw
+        b2x5Z29uIHBvaW50cz0iMzIsOCAyOCw4IDI4LDQgMjQsNCAyNCw4IDIwLDggMjAsMTIgMjQsMTIgMjQs
+        MTYgMjgsMTYgMjgsMTIgMzIsMTIgICIgY2xhc3M9IkdyZWVuIiAvPg0KICA8L2c+DQo8L3N2Zz4L
+</value>
+  </data>
+  <data name="barButtonCreateTransferInvoice.ImageOptions.SvgImage" type="DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v21.2" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        AAEAAAD/////AQAAAAAAAAAMAgAAAFlEZXZFeHByZXNzLkRhdGEudjIxLjIsIFZlcnNpb249MjEuMi42
+        LjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49Yjg4ZDE3NTRkNzAwZTQ5YQUBAAAAHURl
+        dkV4cHJlc3MuVXRpbHMuU3ZnLlN2Z0ltYWdlAQAAAAREYXRhBwICAAAACQMAAAAPAwAAAL4DAAAC77u/
+        PD94bWwgdmVyc2lvbj0nMS4wJyBlbmNvZGluZz0nVVRGLTgnPz4NCjxzdmcgeD0iMHB4IiB5PSIwcHgi
+        IHZpZXdCb3g9IjAgMCAzMiAzMiIgdmVyc2lvbj0iMS4xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcv
+        MjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4bWw6c3Bh
+        Y2U9InByZXNlcnZlIiBpZD0iTGF5ZXJfMSIgc3R5bGU9ImVuYWJsZS1iYWNrZ3JvdW5kOm5ldyAwIDAg
+        MzIgMzIiPg0KICA8c3R5bGUgdHlwZT0idGV4dC9jc3MiPgoJLkJsYWNre2ZpbGw6IzcyNzI3Mjt9Cgku
+        WWVsbG93e2ZpbGw6I0ZGQjExNTt9CgkuQmx1ZXtmaWxsOiMxMTc3RDc7fQoJLkdyZWVue2ZpbGw6IzAz
+        OUMyMzt9CgkuUmVke2ZpbGw6I0QxMUMxQzt9CgkuV2hpdGV7ZmlsbDojRkZGRkZGO30KCS5zdDB7b3Bh
+        Y2l0eTowLjc1O30KCS5zdDF7b3BhY2l0eTowLjU7fQoJLnN0MntvcGFjaXR5OjAuMjU7fQo8L3N0eWxl
+        Pg0KICA8ZyBpZD0iQWRkRm9vdGVyIj4NCiAgICA8cmVjdCB4PSI0IiB5PSIxOCIgd2lkdGg9IjE0IiBo
+        ZWlnaHQ9IjYiIGNsYXNzPSJZZWxsb3ciIC8+DQogICAgPGcgY2xhc3M9InN0MCI+DQogICAgICA8cGF0
+        aCBkPSJNMTgsOEg0VjZoMTRWOHogTTE4LDEwSDR2MmgxNFYxMHogTTE4LDE0SDR2MmgxNFYxNHoiIGNs
+        YXNzPSJCbGFjayIgLz4NCiAgICA8L2c+DQogICAgPHBhdGggZD0iTTIyLDI2aC0yaC0ySDJWNGgxOHYx
+        NGgydi00VjNjMC0wLjUtMC41LTEtMS0xSDFDMC41LDIsMCwyLjUsMCwzdjI0YzAsMC41LDAuNSwxLDEs
+        MWgyMGMwLjUsMCwxLTAuNSwxLTFWMjYgICB6IiBjbGFzcz0iQmxhY2siIC8+DQogICAgPHBvbHlnb24g
+        cG9pbnRzPSIzMiwyMCAyOCwyMCAyOCwxNiAyNCwxNiAyNCwyMCAyMCwyMCAyMCwyNCAyNCwyNCAyNCwy
+        OCAyOCwyOCAyOCwyNCAzMiwyNCAgIiBjbGFzcz0iR3JlZW4iIC8+DQogIDwvZz4NCjwvc3ZnPgs=
+</value>
+  </data>
+  <data name="frmSInvoice.IconOptions.Icon" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        AAABAAQAQEAAAAEAIAAoQgAARgAAADAwAAABACAAqCUAAG5CAAAgIAAAAQAgAKgQAAAWaAAAEBAAAAEA
+        IABoBAAAvngAACgAAABAAAAAgAAAAAEAIAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAALCy+cgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAACwsvnIsLL6/LCy+0SsrvcwrK73NKyu9zSsrvc0rK73NKyu9zSsr
+        vc0rK73NKyu9zSsrvc0rK73NKyu9zSsrvc0rK73NKyu9zSsrvc0rK73NKyu9zSsrvc0rK73NKyu9zSsr
+        vc0rK73NKyu9zSsrvc0rK73NKyu9zSsrvc0rK77OKyu+yysrvrsrK72iKyu+hiwsvWorK7xPKiq8MSws
+        uhkxMbYKLCy9AyoqvAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAsLL6ILCy+3iwsvvYsLL70LCy+9Sws
+        vvUsLL71LCy+9SwsvvUsLL71LCy+9SwsvvUsLL71LCy+9SwsvvUsLL71LCy+9SwsvvUsLL71LCy+9Sws
+        vvUsLL71LCy+9SwsvvUsLL71LCy+9SwsvvUsLL71LCy+9SwsvvUsLL71LCy+9SwsvvQsLL7xLCy+7Cws
+        vuYsLL7hKyu91iwsvb8sLL2gLCy9eywsvU4qKrwoOzu0BQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKyu9jSws
+        vuYsLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/yws
+        vv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/yws
+        vv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL77LCy+8CwsvuIsLL7PKyu+rywsvn8rK75LKSm9HTAw
+        tgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAACsrvYssLL7lLCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/yws
+        vv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/yws
+        vv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/yws
+        vvosLL7kKyu9wywsvZQsLL1cKyu+Jjc34QEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAArK72LLCy+5Swsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/yws
+        vv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/yws
+        vv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/yws
+        vv8sLL7/LCy+/ywsvv8sLL7/LCy+/ysrvf8sLL30LCy+zywsvpQrK75PLi68GQAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKyu9iywsvuUsLL7/LCy+/yws
+        vv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/yws
+        vv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvvwsLL70LCy+7ywsvugsLL7hLCy+3ywsvt8sLL7fLCy+4Sws
+        vucsLL7uLCy+9Swsvv0sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL75Kyu9yyws
+        vXgqKrswKCi+CgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACsr
+        vYssLL7lLCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/yws
+        vv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL75LCy+8CwsvuUsLL7OLCy+rywsvpssLL6GLCy9ciws
+        vm0sLL1tLCy9biwsvXQsLL2FLCy9misrvbIsLL3PLCy+4ywsvvAsLL75LCy+/ywsvv8sLL7/LCy+/yws
+        vv8sLL7/LCy+/ywsvv8rK73yKyu9qSoqvkkoKL8SJye9AgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAArK72LLCy+5Swsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/yws
+        vv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/iwsvvksLL7vKyu9ySwsvZMrK71kKyu9PS8v
+        vx0yMr4LLCy+BiwsvQYsLL4FLCy9BSwsvQUsLL0GLCy9BiUlswsqKrwgKyu+PysrvWQsLL2VLCy9yiws
+        vu4sLL75LCy+/iwsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/iwsvvorK77KKiq+ZikpvRooKL4CAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKyu9iywsvuUsLL7/LCy+/ywsvv8sLL7/LCy+/yws
+        vv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/iwsvu4rK761Kyu/aSoq
+        vzYrK74XKyu9CysrvQYxMb8CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKSm8Aysr
+        vgYrK70LLi6/GS0tvzgrK75tKyu9tywsvfMsLL7+LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy++iws
+        vtsrK75+KCi+HisrvQEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACsrvYssLL7lLCy+/yws
+        vv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/Kyu+9Ssr
+        vsEsLL1vLS2/LCoqvxIoKMIFAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAtLcEGKyu+Eisruy8rK7xtKyu+wSwsvvUsLL7/LCy+/yws
+        vv8sLL7/LCy+/ywsvv8sLL78LCy+3CsrvoQrK70aAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAArK72LLCy+5Swsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/yws
+        vv8sLL7/LCy+3SsrvpErK75FLCy9FQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKyu8FCsr
+        vUIsLL6TLCy+3iwsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv0sLL7ZKyu+eicnug8AAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAKyu9iywsvuUsLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/yws
+        vv8sLL7/LCy+/ywsvv8sLL39LCy+zCwsvnIsLL4nKyu7AwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAABKSpABKyu+KCwsvnMsLL7JKyu9/Swsvv8sLL7/LCy+/ywsvv8sLL7/LCy++yws
+        vtIrK71dLi63CwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACsrvYssLL7lLCy+/ywsvv8sLL7/LCy+/yws
+        vv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL77LCy9xysrvV8sLL4TAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAsLL0TKyu9XisrvcIsLL74LCy+/yws
+        vv8sLL7/LCy+/ywsvv8sLL74LCy9wSwsvTorK78GAAAAAAAAAAAAAAAAAAAAAAAAAAArK72LLCy+5Sws
+        vv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL75Kyu+zSwsvlksLL4LAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACsr
+        vQ4rK71TKyu9xywsvvksLL7/LCy+/ywsvv8sLL7/LCy+/ywsvvcrK76PKyu/ISgowQEAAAAAAAAAAAAA
+        AAAAAAAAKyu9iywsvuUsLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL76LCy+zysr
+        vVwrK70IAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAKyu9DSsrvVkrK73TLCy++ywsvv8sLL7/LCy+/ywsvv8sLL78LCy93ysr
+        vlcqKr8NAAAAAAAAAAAAAAAAAAAAACsrvYssLL7lLCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/yws
+        vv8sLL79LCy+1SsrvWsjI7IJAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACsrvQEsLL4OLCy+aSwsvtosLL79LCy+/yws
+        vv8sLL7/LCy+/ywsvvssLL2hLCy9LQAAAAAAAAAAAAAAAAAAAAArK72LLCy+5Swsvv8sLL7/LCy+/yws
+        vv8sLL7/LCy+/ywsvv8sLL7/LCy+5ysrvYopKbwXAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAALS2/AS0t
+        wRMsLL2HLCy+5Cwsvv8sLL7/LCy+/ywsvv8sLL7/Kyu+5Csrv14rK8QHAAAAAAAAAAAAAAAAKyu9iyws
+        vuUsLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/CwsvqkrK744IiK2AQAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAALCy9LysrvqksLL73LCy+/ywsvv8sLL7/LCy+/ywsvvwsLL6VLCy+JwAA
+        AAAAAAAAAAAAACsrvYssLL7lLCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ysrvdgsLL5jKyvACgAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACoqvQYrK75gLCy+0Cwsvv8sLL7/LCy+/yws
+        vv8sLL7/LCy+zSwsvlMAAAAAAAAAAAAAAAArK72LLCy+5Swsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ysr
+        vv0rK72WKyu9JwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKyu9Iyws
+        vpUsLL70LCy+/ywsvv8sLL7/LCy+/ywsvfIsLL2AKiq+DgAAAAAAAAAAKyu9iywsvuUsLL7/LCy+/yws
+        vv8sLL7/LCy+/ywsvv4rK77eKyu+Uy4uwQYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAB8ftAUrK71bLCy+0iwsvv8sLL7/LCy+/ywsvv8sLL3/LCy9pioqvS5FRdEBAAAAACsr
+        vYssLL7lLCy+/ywsvv8sLL7/LCy+/ywsvv8sLL75LCy+mywsviYAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACQktwMqKr0RKyu9HCsr
+        vyQsLL0lLCy9IiwsvhksLL4MAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAALCy9LSwsvZwsLL38LCy+/ywsvv8sLL7/LCy9/yws
+        vcMrK7xTMzPCCgAAAAArK72LLCy+5Swsvv8sLL7/LCy+/ywsvv8sLL7+LCy96i0tvF0tLbwPAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKiq/Aykp
+        vQ0pKbwsKyu9aCsrvZEsLL6tLCy9tiwsvagsLL6GLCy+Uy0twBotLb8HLi7CAQAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAC0twAsrK71kKyu97Sws
+        vv4sLL7/LCy+/ywsvv8sLL7aLCy9fS0tvSAtLb0BKyu9iywsvuUsLL7/LCy+/ywsvv8sLL7/LCy++iws
+        vcgrK7w3KCiyAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAKyu/Aioqvx0qKr9oKyu+wiwsvuosLL71LCy++CwsvvksLL74LCy+9Csrvt8sLL6kLS2/QSws
+        wA0qKr8BAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAtLcABLCy+PSwsvsksLL79LCy+/ywsvv8sLL7/LCy+7CwsvqAsLL03LCy9AisrvYssLL7lLCy+/yws
+        vv8sLL7/LCy+/ywsvvQsLL2dKSm6IAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAACsrvyQrK76EKyu+4iwsvvgsLL7+LCy+/ywsvv8sLL7/LCy+/yws
+        vv8sLL79LCy+8SsrvscrK75XKiq/EAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAACsrvSUrK72XLCy++ywsvv8sLL7/LCy+/ywsvvIrK720LCy8TCws
+        vAMrK72LLCy+5Swsvv8sLL7/LCy+/ywsvv8sLL7wKyu9dSoquxMAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACcnvQ8sLL10LCy93Swsvv8sLL7/LCy+/yws
+        vv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL76LCy9vysrvkogIMoDAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAArK70ULCy+bSwsvvksLL7/LCy+/yws
+        vv8sLL73LCy+xywsvWMsLL0EKyu9iywsvuUsLL7/LCy+/ywsvv8sLL7/Kyu+5ywsvVcsLL0MAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAArK75KLCy+vyws
+        vv0sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvvYsLL6VKiq+KQAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAALCy8Ciws
+        vlIsLL7rLCy+/iwsvv8sLL7/LCy9/CwsvdcsLL52LCy+BCsrvYssLL7lLCy+/ywsvv8sLL7/LCy+/Ssr
+        vtgrK71CLCy9CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAC4u
+        ugEsLLQNLCy+kCwsvu0sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/yws
+        vv8sLL7/LCy9zywsvVw1NccEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAACwstQUsLL0/LCy+1SwsvvwsLL7/LCy+/ywsvf8sLL3lLCy+iCsrvgQrK72LLCy+5Sws
+        vv8sLL7/LCy+/ywsvvkrK73GKiq8MykpuwUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAtLb0DLS29Kywsvr0sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/yws
+        vv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvessLL2BLi7ADgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAjI6UBKyu8MSwsvsMsLL75LCy+/ywsvv8sLL7/LCy+7Csr
+        vZMrK70FKyu9iywsvuUsLL7/LCy+/ywsvv8sLL72Kyu+uikpvCgkJLkDAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAALCy/BCwsv0QsLL3NLCy+/ywsvv8sLL7/LCy+/yws
+        vv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL71LCy+kikpuxkAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACoqviksLL66LCy++Cws
+        vv8sLL7/LCy+/ywsvuwrK72SKyu9BSsrvYssLL7lLCy+/ywsvv8sLL7/LCy+9SsrvbUpKb4jIyPBAgAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAC0tvQQtLb1JLCy+0Cws
+        vv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy99yws
+        vZYrK70cAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAqKr4pLCy+uiwsvvgsLL7/LCy+/ywsvv8sLL7sKyu+kSsrvgUsLL2MLCy+5iwsvv8sLL7/LCy+/yws
+        vvUsLL22LS3AJDExxQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAtLb0ELS29Riwsvc4sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/yws
+        vv8sLL7/LCy+/ysrvvYrK76ULi7BGgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAKiq+KSwsvrosLL74LCy+/ywsvv8sLL7/LCy+7CsrvpErK74FLCy9gyws
+        vuQsLL7/LCy+/ywsvv8sLL73LCy+wC0tvS4uLrsEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAALCy9AiwsvS0sLL69LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/yws
+        vv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL3rLCy9gy8vvhAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACoqviksLL66LCy++Cwsvv8sLL7/LCy+/yws
+        vuwrK76RKyu+BS0tvnEsLL7gLCy+/ywsvv8sLL7/LCy++ywsvs0rK745Kiq+BgAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACsrvQEsLMANLCy+lSwsvvAsLL7/LCy+/yws
+        vv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+0Ssrvl4wMLsEAAAAAAAA
+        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
+        AAAuLr8OLCy+WSwsvtMsLL78LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+6SsrvqIrK75PLCy/EwAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAsLL8WKyu9UisrvaUsLL7oLCy+/yws
+        vv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvuwrK76RKyu+BQAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAACkpwBAsLL5zLCy+1SwsvvssLL7/LCy+/ywsvv8sLL7/LCy+/yws
+        vv8rK774Kyu+wSwsvm8rK74tKiq7DAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACgovQwrK74vKyu+dCsr
+        vcUrK733LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/yws
+        vv8sLL7sKyu+kSsrvgUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAtLboBLCy8EisrvncsLL7ULCy++iws
+        vv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7oKyu+pysrvVktLbwnKiq+ESgowQYAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAsLMAGKyu9Eioq
+        uykqKr1bKyu+qisrvussLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/yws
+        vv8sLL7/LCy+/ywsvv8sLL7/LCy+7CsrvpErK74FAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACsr
+        vgEqKr8RLCy+ciwsvtAsLL74LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvvwrK77pKyu9qSsr
+        vmcqKr86Kiq/HCsrvg4sLL4JKiq/Bi0twgMrK7kCAAAAAAAAAAAAAAAAKCi+ASoqvAQsLLsGKiq9CSsr
+        vg0tLcAdLCy+OysrvWssLL2sKyu96ywsvvwsLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/yws
+        vv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvuwrK76RKyu+BQAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAKiq/ASsruhAsLLxYKyu+vCsrvvosLL7+LCy+/ywsvv8sLL7/LCy+/yws
+        vv8sLL7/LCy+/SwsvvgsLL3tLCy+zSsrvqQrK753LCy+UyoqvzstLcAnKyu7Giwsvw8xMcELLi6+Dioq
+        vhcqKrwoLCy7PSoqvVYrK752Kyu+oSsrvc4sLL3tLCy++Cwsvv4sLL7/LCy+/ywsvv8sLL7/LCy+/yws
+        vv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7sKyu+kSsr
+        vgUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAALCy8DCsrvzosLL+UKyu+4yws
+        vv0sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvvosLL7zLCy+6iwsvt8sLL3MLCy+uCws
+        vawsLL6jLCy+niwsvqEsLL2pKyu9uSsrvswsLL7hLCy+6iwsvvIsLL76LCy+/ywsvv8sLL7/LCy+/yws
+        vv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/yws
+        vv8sLL7/LCy+7CsrvpErK74FAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAtLcEGLCy/JisrvmIrK72vKyu+8Cwsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/yws
+        vv8sLL7/LCy+/CwsvvcsLL70LCy+8SwsvvAsLL7wLCy+8ywsvvcsLL78LCy+/ywsvv8sLL7/LCy+/yws
+        vv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/yws
+        vv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvuwrK76RKyu+BQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAqKr8PKyu9OCsrvngsLL65LCy+5iwsvv0sLL7/LCy+/yws
+        vv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/yws
+        vv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/yws
+        vv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7sKyu+kSsrvgUAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAqKrsRLCy+Qiws
+        vngsLL6qLCy+0CwsvuosLL7+LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/yws
+        vv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/yws
+        vv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+7Csr
+        vpArK74FAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAqKrwKKyu+Lysrvl4sLL6LLCy9uSwsvs8sLL7gLCy+7SwsvvYsLL79LCy+/yws
+        vv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/yws
+        vv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/yws
+        vv8sLL7/LCy+/ywsvvAsLL6VLCy+BQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGBpYBJia4Diwsvi8qKr5OKyu9dSws
+        vpcsLL6xLCy9xysrvtksLL7fLCy+4iwsvuYsLL7nLCy+5ywsvucsLL7nLCy+5ywsvucsLL7nLCy+5yws
+        vucsLL7nLCy+5ywsvucsLL7nLCy+5ywsvucsLL7nLCy+5ywsvucsLL7nLCy+5ywsvucsLL7nLCy+5yws
+        vucsLL7nLCy+5ywsvucsLL7nLCy+5ywsvucsLL7ZLCy+iywsvgUAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACcn
+        uQEsLL4CKiq+AyYmuAktLb8TLi7AIy0tvzosLL5TLS2/ZSwsvnMrK76FKyu+iysrvosrK76KKyu+iisr
+        voorK76KKyu+iisrvoorK76KKyu+iisrvoorK76KKyu+iisrvoorK76KKyu+iisrvoorK76KKyu+iisr
+        voorK76KKyu+iisrvoorK76KKyu+iisrvoorK76KKyu+iisrvosrK76LKyu+gCsrv1ArK78D////////
+        /////////////4AAAAAP////AAAAAAD///8AAAAAAB///wAAAAAAA///AAAAAAAA//8AAAAAAAB//wAA
+        AAfAAB//AAAA//4AD/8AAAf//8AH/wAAH///8AH/AAA////4Af8AAP////4A/wAB/////wB/AAP/////
+        gD8AB//////APwAP/////+AfAA//////4B8AH//////wDwA///////gPAD//////+AcAf//////8BwB/
+        //////wHAP//+D///gcA///gD//+AwD//4AH//4DAf//gAP//wMB//8AAf//AwH//gAB//8BAf/+AAD/
+        /wEB//4AAP//AQH//gAA//8BAf/+AAD//wEB//4AAP//AYH//gAB//8Bgf//AAH//wGB//+AA///AYD/
+        /4AH//8BgP//4A///gGA///wP//+AYD///////4BwH///////AHAf//////8AcA///////gB4D//////
+        +AHgH//////wAfAP/////+AB8Af/////wAH4A/////+AAfgB/////wAB/AD////+AAH+AH////wAAf8A
+        P///+AAB/4AP///gAAH/wAP//4AAAf/gAH/8AAAB//AAAAAAAAH//AAAAAAAAf//AAAAAAAB///AAAAA
+        AAH///AAAAAAAf///wAAAAAB/////AAAAAMoAAAAMAAAAGAAAAABACAAAAAAAAAkAAAAAAAAAAAAAAAA
+        AAAAAAAALCy+FQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAKCjCASsrvQEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAALCy+cCwsvl4rK71kKyu9YisrvWIrK71iKyu9YisrvWIrK71iKyu9Yisr
+        vWIrK71iKyu9YisrvWIrK71iKyu9YisrvWIrK71iKyu9YisrvWIrK71iKyu9YisrvWIrK75jKyu+YCsr
+        vVErK749LCy9KSoquxUoKLADAAAAAAAAAAAAAAAALCy7AS0tvQEAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAALCy+mCwsvvssLL7/LCy+/iwsvv8sLL7/LCy+/yws
+        vv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/yws
+        vv8sLL7/LCy+/SwsvvEsLL7fLCy+zisrvbMsLL2KLCy9XSsrvS4vL7gIAAAAAAAAAAAAAAAAKyu8AgAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKyu9oCwsvvUsLL79LCy++yws
+        vvwsLL78LCy+/CwsvvwsLL78LCy+/CwsvvwsLL78LCy+/CwsvvwsLL78LCy+/CwsvvwsLL78LCy+/Cws
+        vvwsLL78LCy+/CwsvvwsLL77LCy+/Cwsvv4sLL7/LCy+/ywsvv8sLL76LCy+6Ssrvs4sLL6ZKyu+Visr
+        vBsxMbQBAAAAACoquwEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKyu9niws
+        vvgsLL7/LCy+/iwsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/yws
+        vv4sLL7+LCy+/Swsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/iwsvv0sLL7/LCy+/yws
+        vv8sLL77Kyu96CwsvbUsLL5iLCy/GAAAAAAAAAAALCy9AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAKyu9niwsvvgsLL7/LCy+/iwsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/yws
+        vv8sLL7/LCy+/iwsvv0sLL7/LCy+/ywsvv4sLL75LCy+8CwsvugsLL7oLCy+6Cwsvu0sLL72LCy+/iws
+        vv8sLL7/LCy+/SwsvvwsLL7/LCy+/ywsvv8sLL7wKyu9qywsvEIlJboGAAAAACsrvgEAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAKyu9niwsvvgsLL7/LCy+/iwsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/yws
+        vv8sLL7/LCy+/ywsvv4sLL7+LCy+/ywsvv4sLL7rLCy+yywsvqEsLL5/LCy+aCwsvVgsLL1XLCy9WCws
+        vWMsLL14Kyu9mSwsvsEsLL7jLCy+/Cwsvv8sLL79LCy+/Swsvv4sLL7+LCy+/ysrvd4qKr5wJye+EwAA
+        AAAoKL4BAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKyu9niwsvvgsLL7/LCy+/iwsvv8sLL7/LCy+/yws
+        vv8sLL7/LCy+/ywsvv8sLL7+LCy+/iwsvv8sLL7/LCy+2ywsvpksLL1XKyu9Ki0tvQwAAAAAAAAAAAAA
+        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
+        vS8tLb8mLS2+KioqvDorK7xVKyu9dSsrvp0rK73QLCy99Cwsvv8sLL7/LCy+/Swsvv8sLL7/LCy+/yws
+        vv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7+LCy+/ywsvsUqKr4fAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAKyu/AQAAAAAsLMEQKyu/ZSwsvscrK777LCy+/ywsvv4sLL79LCy+/Swsvv8sLL7/LCy+/yws
+        vv0sLL3xLCy+4SwsvtcsLL7RLCy+0ywsvt0sLL7tLCy+/Cwsvv8sLL7/LCy+/ywsvv4sLL7+LCy+/yws
+        vv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7+LCy+/ywsvsUqKr4fAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKyvEASsrvS0rK76FLCy+0SwsvvksLL7/LCy+/yws
+        vv4sLL7+LCy+/iwsvv4sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv4sLL7+LCy+/iws
+        vv4sLL7+LCy+/iwsvv4sLL7+LCy+/iwsvv4sLL7+LCy+/iwsvv4sLL7+LCy+/iwsvv4sLL79LCy+/yws
+        vsQqKr4eAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAqKr4BAAAAAAAAAAAqKroILCy+OSws
+        vnwsLL65LCy+5iwsvv4sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/yws
+        vv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/yws
+        vv8sLL7+LCy+/ywsvscqKr4eAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACsr
+        vQEqKr0BAAAAACoqvwUqKr0hKyu9TSsrvoEsLL6pLCy+zCwsvuMrK77zLCy+9iwsvvcsLL75LCy++Sws
+        vvksLL75LCy++SwsvvksLL75LCy++SwsvvksLL75LCy++SwsvvksLL75LCy++SwsvvksLL75LCy++Sws
+        vvksLL75LCy++SwsvvksLL74LCy+/CwsvsYsLL4gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAALS2/AS4uwQEAAAAAAAAAACYmwwQpKbsWLCy+Li0tvkssLL5sLS2/gisr
+        vpMrK76fKyu+nysrvp4rK76eKyu+nisrvp4rK76eKyu+nisrvp4rK76eKyu+nisrvp4rK76eKyu+nisr
+        vp4rK76eKyu+nisrvp4rK76eKyu+nisrvp4rK76eKyu+oCsrvnwrK8AU////////AAD///////8AAAAA
+        AAP//wAAAAAAAH//AAAAAAAAH/8AAAAAAAAH/wAAAAAP4AP/AAAAAH/8AP8AAAAB//+AfwAAAAf//8A/
+        AAAAD///4D8AAAAf///4HwAAAD////gPAAAAf////A8AAAD////+BwAAAP////8HAAAB/////wcAAAH/
+        ////gwAAA//4P/+DAAAD//Af/4MAAAP/4A//wQAAB//AB//BAAAH/4AD/8EAAAf/gAP/wQAAB/+AA//B
+        AAAH/4AD/8EAAAf/gAf/wQAAh//AB//BAACD/+AP/8EAAIP/8B//gQAAg//8f/+BAACB/////4EAAIH/
+        ////AQAAwf////8BAADA/////gEAAOB////8AQAA4D////wBAADwP///+AEAAPAP///wAQAA+Af//8AB
+        AAD8A///gAEAAP4A//4AAQAA/wAf8AABAAD/wAAAAAEAAP/gAAAAAQAA//wAAAABAAD//wAAAAEAAP//
+        +AAAAwAAKAAAACAAAABAAAAAAQAgAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAACwsviApKbsFKCi6CSgo
+        uggoKLoIKCi6CCgouggoKLoIKCi6CCgouggoKLoIKCi6CCgouggoKLoIKCi6CCgovAgnJ74HIyO2AQAA
+        AAAAAAAAAAAAAAAAAAAsLL0CLCy+AgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAALCy+pyws
+        vtcsLL7SLCy+0ywsvtMsLL7TLCy+0ywsvtMsLL7TLCy+0ywsvtMsLL7TLCy+0ywsvtMsLL7SLCy+0yws
+        vs4sLL61LCy+lywsvWosLL03KSm8CgAAAAAAAAAAKyu8ASoqvQEAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAsLL6/LCy+/ywsvv4sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/yws
+        vv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvu8sLL7AKyu9cSwsvR8AAAAALy+9ASwsvgIAAAAAAAAAAAAA
+        AAAAAAAAAAAAACwsvrssLL7/LCy+/Swsvv4sLL7+LCy+/iwsvv4sLL7+LCy+/iwsvvssLL79LCy+/yws
+        vv8sLL7+LCy+9SwsvvAsLL7xLCy++iwsvv8sLL7/LCy+/ywsvv8sLL3/LCy+2isrvWsqKrkKAAAAACws
+        vQIAAAAAAAAAAAAAAAAAAAAALCy+vCwsvv8sLL7+LCy+/ywsvv8sLL7/LCy+/ywsvv4sLL7+LCy+/yws
+        vvwsLL7PLCy+kiwsvl4sLL5DLCy9PCwsvT4sLL1NLCy9eCwsvrAsLL7qLCy+/ywsvv4sLL7+LCy+/yws
+        vq4pKb4iAAAAACwsvgIAAAAAAAAAAAAAAAAsLL68LCy+/ywsvv4sLL7/LCy+/ywsvv8sLL7+LCy+/iws
+        vv8sLL7HKyu+WCkpvhMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMTG9BSsrvjEsLL2RLCy+8Cws
+        vv8sLL78LCy+/ywsvs4rK74tAAAAACwsvgIAAAAAAAAAACwsvrwsLL7/LCy+/iwsvv8sLL7/LCy+/iws
+        vv8sLL72LCy+gykpvREAAAAAKSm/AS4uwAErK74DLCy+AywsvQIsLL0CLCy+Ay0tvQIAAAAAMTHEAQAA
+        AAAsLL4+LCy+ySwsvv8sLL76LCy+/ywsvsgrK7wbAAAAACwsvQIAAAAALCy+vCwsvv8sLL7+LCy+/yws
+        vv4sLL7/LCy+9SwsvWMAAAAALS29ASsrvgIsLL4BAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACws
+        vQErK74CKyu+AgAAAAAqKrwbLCy+tywsvv8sLL76LCy+/ywsvp8hIb4CAAAAACsrvgEsLL68LCy+/yws
+        vv4sLL7+LCy+/ywsvvosLL5oAAAAAC0tvwMrK74CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAqKr0BKyu9AwAAAAAqKrwZLCy+xSwsvv8sLL79LCy++isrvU8AAAAAKyu9Aiws
+        vrwsLL7/LCy+/iwsvv0sLL7/LCy+lAAAAAAxMcIBKyu9AQAAAAAAAAAAAAAAAAAAAAAAAAAAKyu9ASws
+        vQEsLL0BAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKyu9AwAAAAAsLL4xLCy+5Swsvv8sLL7/LCy+tCws
+        wAYAAAAALCy+vCwsvv8sLL78LCy+/ysrvtssLL0iAAAAACwsvgIAAAAAAAAAAAAAAAAAAAAAKyu+ASws
+        vwIAAAAAAAAAAAAAAAAqKr0BLS2+AQAAAAAAAAAAAAAAAAAAAAAAAAAALS2+AgAAAAAsLL56LCy+/yws
+        vv8sLL7zLCy9OwAAAAAsLL68LCy+/ywsvv0sLL7/Kyu+fAAAAAArK74CAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAtLbwBAAAAACgouwcrK70VLCy8DQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAArK74CAAAAACsr
+        viEsLL3aLCy+/ywsvv8sLL16AAAAACwsvrwsLL7/LCy+/ywsvuksLLwsAAAAACwsvQIAAAAAAAAAAAAA
+        AAAAAAAAAAAAACYmwgUrK75ZLCy+tiwsvtIsLL7GKyu+fSwswBMAAAAALCy+AQAAAAAAAAAAAAAAAAAA
+        AAAsLL4BAAAAACsrvZMsLL7/LCy+/ywsvrYtLbwVLCy+vCwsvv8sLL7/LCy+uikptwkAAAAAKyu8AQAA
+        AAAAAAAAAAAAADAwuwEAAAAALCy9fCwsvv4sLL7/LCy+/iwsvv4sLL7/LCy+tCsrvhMAAAAAKyu+AQAA
+        AAAAAAAAAAAAACwsvgIAAAAALCy+Uywsvv4sLL7/LCy+2CwsvTEsLL68LCy+/ywsvv8rK76UAAAAACsr
+        wQEAAAAAAAAAAAAAAAAsLL8CAAAAACwsvTwsLL7vLCy+/ywsvvwsLL79LCy+/Swsvv0sLL7/LCy9ewAA
+        AAAsLLwBAAAAAAAAAAAAAAAALCy+AgAAAAAsLL0sLCy+6ywsvv8sLL3vLCy+SCwsvrwsLL7/LCy+/ysr
+        vXcAAAAALi6+AgAAAAAAAAAAAAAAACwsvgIAAAAALCy+gCwsvv8sLL78LCy+/ywsvv8sLL7/LCy+/Cws
+        vv8sLL27Kyu9CAAAAAAsLL0BAAAAAAAAAAAsLL4BAAAAACsrvRosLL7XLCy+/ywsvvgrK71ULCy+vSws
+        vv8sLL7/LCy9bAAAAAAtLb0CAAAAAAAAAAAAAAAAKiq+AQAAAAAsLL2NLCy+/ywsvv0sLL7/LCy+/yws
+        vv8sLL79LCy+/ywsvsMsLL4NAAAAACwsvgEAAAAAAAAAACsrvgEAAAAAKiq+FiwsvtMsLL7/LCy+9ysr
+        vlIsLL6zLCy+/ywsvv8sLL59AAAAACwsvgIAAAAAAAAAAAAAAAAsLL4CAAAAACwsvmcsLL7/LCy+/Cws
+        vv4sLL7/LCy+/iwsvvssLL7/LCy+py8vxAEAAAAALCy+AQAAAAAAAAAAKyu+AQAAAAApKb4bLCy+2Sws
+        vv8sLL73Kyu+UiwsvqQsLL7/LCy+/ysrvZoAAAAAKCi7AQAAAAAAAAAAAAAAACsrvgEAAAAAKyu+GSws
+        vsssLL7/LCy+/Swsvv0sLL79LCy+/ywsvvMsLL5LAAAAAC0tvgIAAAAAAAAAAAAAAAArK74CAAAAACsr
+        vjIsLL7wLCy+/ywsvvcrK75SKyu+iSwsvv8sLL7/LCy+xCwsvA4AAAAALCy9AQAAAAAAAAAAAAAAACsr
+        vQEAAAAAKiq9NCwsvsssLL7/LCy+/iwsvv8sLL7nLCy9YwAAAAAoKMABAAAAAAAAAAAAAAAAAAAAACsr
+        vgIAAAAAKyu9XSwsvv8sLL7/LCy++CsrvlIrK75fLCy++Swsvv8sLL7yKyu9OQAAAAArK74CAAAAAAAA
+        AAAAAAAAAAAAACwsvQEAAAAAKiq7FCsrvlgsLL59LCy+aisrvSgAAAAAKSnAAQAAAAAAAAAAAAAAAAAA
+        AAAAAAAAJye/AQAAAAArK76hLCy+/ywsvv4sLL74Kyu+UisrvS4sLL3iLCy+/ywsvv8rK72NAAAAACkp
+        uwIAAAAAAAAAAAAAAAAAAAAAAAAAACwswAEAAAAAAAAAAAAAAAAAAAAAAAAAAC4uvAEsLL0BAAAAAAAA
+        AAAAAAAAAAAAACsrvgIAAAAAKyu+LSwsvuYsLL7/LCy+/ywsvvgrK75SKSnBBSwsvbEsLL7/LCy+/yws
+        vecrK70xAAAAAC0tvQMAAAAAAAAAAAAAAAAAAAAAAAAAACsrvQErK74CLCy9AiwsvQMrK70CAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAALCzAAgAAAAAsLL6QLCy+/ywsvv0sLL7/LCy++CsrvlIAAAAALCy+Wiws
+        vv4sLL79Kyu+/ysrvq4rK74KAAAAACsrvgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAACwsvQMAAAAALCy+TSwsvvMsLL7/LCy+/Swsvv8sLL74Kyu+UgAA
+        AAAsLL4NLCy+vSwsvv8sLL77LCy+/ywsvoUAAAAAKyu8ASwsvgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAACoqvgErK74DAAAAACsrvi8sLL7dLCy+/ywsvv0sLL7+LCy+/yws
+        vvgrK75SKyu+AgAAAAArK79ALCy+7ywsvv8sLL79LCy+/SwsvoQqKrwHAAAAACsrwAIrK74CKyu+AQAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAACsrvgEtLb4CLi6/AgAAAAArK743LCy+1Cwsvv8sLL79LCy+/yws
+        vv4sLL7/LCy++CsrvlIAAAAAKyu+AgAAAAAsLL5qLCy++ywsvv4sLL78LCy+/ysrvqwrK74qAAAAAC0t
+        vgEAAAAALi68ASwsvQIrK74DLCy9AywswAIyMsQBKSm9AQAAAAAqKsAJKyu9aSwsvuUsLL7/LCy+/Sws
+        vv8sLL7/LCy+/iwsvv8sLL74Kyu+UgAAAAAAAAAALi7AAQAAAAAsLL5yLCy+9ywsvv8sLL78LCy+/yws
+        vuQrK76EKyu+MCgowAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAArK74XKyu9ViwsvrosLL79LCy+/yws
+        vv0sLL7/LCy+/ywsvv8sLL7+LCy+/ywsvvgrK75SAAAAAAAAAAAAAAAAKirEAQAAAAArK71VLCy+3iws
+        vv8sLL7+LCy+/ywsvv8sLL7rLCy+uSwsvowsLL5qLCy+WSwsvV0rK716LCy+oiwsvtQsLL78LCy+/yws
+        vv4sLL79LCy+/ywsvv8sLL7/LCy+/ywsvv4sLL7/LCy++CsrvlIAAAAAAAAAAAAAAAAsLL4BKyu9AgAA
+        AAArK74kKyu+lCwsvuwsLL7/LCy+/iwsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/yws
+        vv4sLL77LCy+/iwsvv4sLL7+LCy+/iwsvv4sLL7+LCy+/Swsvv8sLL73Kyu+UgAAAAAAAAAAAAAAAAAA
+        AAAsLL0BLCy9AgAAAAAkJLMBLCy+MCwsvoAsLL7ELCy+6iwsvvosLL7/LCy+/ywsvv8sLL7/LCy+/yws
+        vv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7+LCy+/ywsvvwsLL5WAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAKyu+AiwsvgEAAAAAAAAAACoqvBArK706LCy+ZiwsvpIsLL6sLCy+uiws
+        vrwsLL68LCy+vCwsvrwsLL68LCy+vCwsvrwsLL68LCy+vCwsvrwsLL68LCy+vCwsvrssLL69LCy+uiws
+        vkD/////AAAf/wAAA/8AAAD/AAfgPwA/+B8Af/4PAf//BwP//4cD///DB///4w///+MP/H/hD/gf8Q/w
+        H/Ef4A/xH+AP8R/wD/EP8B/xD/g/8Y///+GH///hh///wcP//8HB//+B4P//AfB//gH4H/gB/APAAf4A
+        AAH/gAAB//gAASgAAAAQAAAAIAAAAAEAIAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAsLL5yLCy+eiws
+        vnksLL55LCy+eCwsvnYsLL54LCy+fSwsvnIsLL1JLCy9EgAAAAAvL70BLS2+AgAAAAAAAAAALCy+5Cws
+        vv8sLL7+LCy+/ywsvv8sLL7/LCy+/ywsvv8sLL7+LCy+/ywsvvIsLL2VLCy+HQAAAAAsLL4CAAAAACws
+        vt4sLL7/LCy++Swsvv8sLL7uLCy+iiwsvjssLL4gLCy9JCwsvkwsLL6wLCy+/ywsvuwrK75IAAAAACws
+        vgMsLL7hLCy+/ywsvv8sLL7QLCy+JwAAAAAsLL4BAAAAAAAAAAAsLL8BAAAAACwsvkgsLL7wLCy+9yws
+        vTEAAAAALCy+3ywsvv8sLL7fKyu+HgAAAAAsLL4FLCy+BQAAAAAsLL0CLCy+BiwsvgQAAAAALCy+RSws
+        vv8sLL63AAAAACwsvt4sLL7/LCy+YAAAAAAsLL4FAAAAAAAAAAArK7wLLCy9BgAAAAAsLLwBLCy+BAAA
+        AAAsLL6cLCy+/ywsvTMsLL7nLCy+6SsrvBAAAAAAKyu9AgAAAAAsLL5yLCy+5Cwsvs8sLL44AAAAACws
+        vgUAAAAALCy9PSwsvv8sLL5/LCy+7iwsvsEAAAAALi6+BAAAAAAsLL41LCy+/Cwsvv0sLL7/LCy+yCws
+        qwEsLMMBAAAAACsrvRMsLL71LCy+rCwsvu0sLL65AAAAACwsvgUAAAAALCy+RCwsvv8sLL76LCy+/yws
+        vtgtLb4HAAAAAAAAAAArK78NLCy+7ywsvrEsLL7aLCy+2SwstwIAAAAAAAAAACwswAMsLL6sLCy+/yws
+        vvwsLL5mAAAAACwsvgQAAAAAKyu9Jiwsvv8sLL6sLCy+oiwsvv8rK700AAAAACsrvQMAAAAAKCi7Bisr
+        vjwsLL4qAAAAAAAAAAAsLL4EAAAAACwsvm0sLL7/LCy+pywsvkssLL7/Kyu+rQAAAAAtLb4CLCy+BCws
+        vgIAAAAAAAAAACwsvgIsLL4EAAAAACwsvhYsLL7bLCy+/ywsvqgAAAAALCy+sCwsvv8sLL59AAAAAC8v
+        wAErK70BLCy+BS0tvwQuLr8BAAAAACoqvQssLL62LCy+/ywsvv8sLL6qAAAAACwsvhwsLL7TLCy+/yws
+        vq4rK74rAAAAAC4uvAEAAAAAKiq9BSsrvUcsLL7PLCy+/ywsvvosLL7/LCy+qSwsvgIAAAAAKyu+FSws
+        vqAsLL7+LCy+/iwsvtcsLL6vLCy+tCwsvt8sLL7/LCy+/ywsvv8sLL79LCy+/ywsvqwAAAAALCy+AS0t
+        vgEAAAAALCy+MCwsvoosLL7NLCy+7SwsvvAsLL7qLCy+3ywsvt4sLL7hLCy+3ywsvussLL6Y//8AAAAP
+        AAADxwAAD/MAAB/5AAA/+QAAPn0AADw8AAA8PAAAPHwAAD/8AACf+AAAn/AAAMfgAADgAAAA+AAAAA==
+</value>
+  </data>
+</root>
